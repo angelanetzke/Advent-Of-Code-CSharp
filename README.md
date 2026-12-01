@@ -1,6 +1,6 @@
 # Advent Of Code (C#)
 
-Theses are my C# solutions for [Advent of Code](https://adventofcode.com/), an annual set of programming challenges. I previously had separate repos for each year of Advent of Code. This repo inlcudes a merger of those repos.
+Theses are my C# solutions for [Advent of Code](https://adventofcode.com/), an annual set of programming challenges. I previously had separate repos for each year of Advent of Code. This repo includes a merger of those repos.
 
 2015  
 Started: May 2024  
@@ -56,3 +56,8 @@ IDE: VS Code
 Started: December 2025  
 IDE: VS Code  
 .Net version: 10.0  
+
+2026  
+Started: December 2026  
+IDE: VS Code  
+.Net version: 11.0  
